@@ -35,7 +35,7 @@ fan_simulation.input['kelembapan'] = 85
 
 fan_simulation.compute()
 
-print(f"Hasil Kecepatan Kipas: {fan_simulation.output['kecepatan']:.2f}%")
+print(f"Kecepatan Kipas: {fan_simulation.output['kecepatan']:.2f}%")
 
 
 suhu.view()
